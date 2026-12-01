@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-11-28T03:05:02Z",
+  "last_updated": "2026-12-01T09:43:10Z",
   "source": "BCB/SGS-432,11",
   "current": {
     "meta": 13.75,
     "efetiva": 0.050788,
-    "data": "2026-11"
+    "data": "2026-12"
   },
   "copom_decisions": [
     {
@@ -591,6 +591,10 @@
     },
     {
       "data": "2026-11",
+      "taxa": 13.75
+    },
+    {
+      "data": "2026-12",
       "taxa": 13.75
     }
   ],
