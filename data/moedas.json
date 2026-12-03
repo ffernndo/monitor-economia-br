@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-02T16:33:46Z",
+  "last_updated": "2026-12-03T20:50:59Z",
   "source": "BCB/PTAX",
   "usd": {
     "current": {
-      "cotacao_venda": 5.5912,
-      "data": "2026-12-02"
+      "cotacao_venda": 5.6065,
+      "data": "2026-12-03"
     },
     "variations": {
-      "day": 0.41
+      "day": 0.27
     },
     "monthly": [
       {
@@ -344,18 +344,18 @@
       },
       {
         "data": "2026-12",
-        "valor": 5.5912
+        "valor": 5.6065
       }
     ],
     "nome": "US Dollar (USD)"
   },
   "eur": {
     "current": {
-      "cotacao_venda": 6.0698,
-      "data": "2026-12-02"
+      "cotacao_venda": 6.0696,
+      "data": "2026-12-03"
     },
     "variations": {
-      "day": 0.24
+      "day": -0.0
     },
     "monthly": [
       {
@@ -692,18 +692,18 @@
       },
       {
         "data": "2026-12",
-        "valor": 6.0698
+        "valor": 6.0696
       }
     ],
     "nome": "Euro (EUR)"
   },
   "gbp": {
     "current": {
-      "cotacao_venda": 7.2831,
-      "data": "2026-12-02"
+      "cotacao_venda": 7.2767,
+      "data": "2026-12-03"
     },
     "variations": {
-      "day": 0.37
+      "day": -0.09
     },
     "monthly": [
       {
@@ -1040,15 +1040,15 @@
       },
       {
         "data": "2026-12",
-        "valor": 7.2831
+        "valor": 7.2767
       }
     ],
     "nome": "Pound (GBP)"
   },
   "chf": {
     "current": {
-      "cotacao_venda": 6.5872,
-      "data": "2026-12-02"
+      "cotacao_venda": 6.592,
+      "data": "2026-12-03"
     },
     "variations": {
       "day": 0.07
@@ -1388,18 +1388,18 @@
       },
       {
         "data": "2026-12",
-        "valor": 6.5872
+        "valor": 6.592
       }
     ],
     "nome": "Swiss Franc (CHF)"
   },
   "cad": {
     "current": {
-      "cotacao_venda": 3.9303,
-      "data": "2026-12-02"
+      "cotacao_venda": 3.9314,
+      "data": "2026-12-03"
     },
     "variations": {
-      "day": 0.58
+      "day": 0.03
     },
     "monthly": [
       {
@@ -1736,7 +1736,7 @@
       },
       {
         "data": "2026-12",
-        "valor": 3.9303
+        "valor": 3.9314
       }
     ],
     "nome": "Canadian Dollar (CAD)"
