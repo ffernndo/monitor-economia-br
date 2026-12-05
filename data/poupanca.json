@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-04T10:30:48Z",
+  "last_updated": "2026-12-05T02:46:11Z",
   "source": "BCB/SGS-25",
   "current": {
-    "rendimento": 0.6696,
-    "acumulado_ano": 8.23,
-    "acumulado_12m": 8.23,
+    "rendimento": 0.6395,
+    "acumulado_ano": 8.2,
+    "acumulado_12m": 8.2,
     "mes_referencia": "2026-12"
   },
   "monthly": [
@@ -342,7 +342,7 @@
     },
     {
       "data": "2026-12",
-      "valor": 0.6696
+      "valor": 0.6395
     }
   ],
   "acum_ano": [
@@ -680,7 +680,7 @@
     },
     {
       "data": "2026-12",
-      "valor": 8.23
+      "valor": 8.2
     }
   ],
   "acum_12m": [
@@ -974,7 +974,7 @@
     },
     {
       "data": "2026-12",
-      "valor": 8.23
+      "valor": 8.2
     }
   ]
 }
