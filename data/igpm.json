@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-29T03:28:45Z",
+  "last_updated": "2026-12-30T01:46:08Z",
   "source": "BCB/SGS-189",
   "current": {
-    "variacao": 1.24,
-    "acumulado_ano": 6.28,
-    "acumulado_12m": 6.26,
-    "mes_referencia": "2026-11"
+    "variacao": 0.43,
+    "acumulado_ano": 6.73,
+    "acumulado_12m": 6.73,
+    "mes_referencia": "2026-12"
   },
   "monthly": [
     {
@@ -339,6 +339,10 @@
     {
       "data": "2026-11",
       "variacao": 1.24
+    },
+    {
+      "data": "2026-12",
+      "variacao": 0.43
     }
   ],
   "acum_ano": [
@@ -673,6 +677,10 @@
     {
       "data": "2026-11",
       "valor": 6.28
+    },
+    {
+      "data": "2026-12",
+      "valor": 6.73
     }
   ],
   "acum_12m": [
@@ -963,6 +971,10 @@
     {
       "data": "2026-11",
       "valor": 6.26
+    },
+    {
+      "data": "2026-12",
+      "valor": 6.73
     }
   ]
 }
