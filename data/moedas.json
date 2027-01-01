@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-31T01:29:56Z",
+  "last_updated": "2027-01-01T01:47:06Z",
   "source": "BCB/PTAX",
   "usd": {
     "current": {
       "cotacao_venda": 5.6768,
-      "data": "2026-12-30"
+      "data": "2026-12-31"
     },
     "variations": {
-      "day": -0.05
+      "day": 0.0
     },
     "monthly": [
       {
@@ -351,11 +351,11 @@
   },
   "eur": {
     "current": {
-      "cotacao_venda": 6.0288,
-      "data": "2026-12-30"
+      "cotacao_venda": 6.0106,
+      "data": "2026-12-31"
     },
     "variations": {
-      "day": -0.43
+      "day": -0.3
     },
     "monthly": [
       {
@@ -692,18 +692,18 @@
       },
       {
         "data": "2026-12",
-        "valor": 6.0288
+        "valor": 6.0106
       }
     ],
     "nome": "Euro (EUR)"
   },
   "gbp": {
     "current": {
-      "cotacao_venda": 7.2294,
-      "data": "2026-12-30"
+      "cotacao_venda": 7.2192,
+      "data": "2026-12-31"
     },
     "variations": {
-      "day": -0.38
+      "day": -0.14
     },
     "monthly": [
       {
@@ -1040,18 +1040,18 @@
       },
       {
         "data": "2026-12",
-        "valor": 7.2294
+        "valor": 7.2192
       }
     ],
     "nome": "Pound (GBP)"
   },
   "chf": {
     "current": {
-      "cotacao_venda": 6.5529,
-      "data": "2026-12-30"
+      "cotacao_venda": 6.5273,
+      "data": "2026-12-31"
     },
     "variations": {
-      "day": -0.07
+      "day": -0.39
     },
     "monthly": [
       {
@@ -1388,18 +1388,18 @@
       },
       {
         "data": "2026-12",
-        "valor": 6.5529
+        "valor": 6.5273
       }
     ],
     "nome": "Swiss Franc (CHF)"
   },
   "cad": {
     "current": {
-      "cotacao_venda": 3.9436,
-      "data": "2026-12-30"
+      "cotacao_venda": 3.9359,
+      "data": "2026-12-31"
     },
     "variations": {
-      "day": -0.06
+      "day": -0.2
     },
     "monthly": [
       {
@@ -1736,7 +1736,7 @@
       },
       {
         "data": "2026-12",
-        "valor": 3.9436
+        "valor": 3.9359
       }
     ],
     "nome": "Canadian Dollar (CAD)"
